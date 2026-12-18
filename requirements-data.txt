@@ -1,0 +1,6 @@
+# Optional dependencies for rebuilding the paper corpus and index.
+-r requirements.txt
+arxiv==4.1.0
+requests>=2.32,<3
+tqdm==4.70.1
+langchain-text-splitters==1.1.3

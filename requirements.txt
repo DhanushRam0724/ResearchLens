@@ -1,0 +1,9 @@
+# Direct runtime dependencies; versions taken from the supplied working Windows environment.
+streamlit==1.67.0
+faiss-cpu==1.16.0
+sentence-transformers==6.3.0
+torch==2.15.0
+numpy==2.5.1
+google-genai==3.6.1
+python-dotenv==1.2.4
+pymupdf==2.1

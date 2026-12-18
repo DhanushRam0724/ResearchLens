@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+env/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Data and full text: publish only after redistribution rights are verified.
+[Dd]ata/
+evaluation/evaluation_results.json
+evaluation/retrieval_candidates.json
+
+# Backups, logs and packages
+*.bak
+*.bak_*
+*.tmp
+*.log
+*.zip
+installed_packages.txt
+ResearchLens_Source.zip
+.DS_Store
+Thumbs.db
